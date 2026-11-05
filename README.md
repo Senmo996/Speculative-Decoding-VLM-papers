@@ -14,6 +14,8 @@
 <!-- PAPERS_START -->
 | Date | Title |
 |:---:|:---|
+| 2026-11-04 | [RECAP: Context-Aware Prediction Recycling with Request-Local and Persistent Memories for Multimodal Speculative Decoding](http://arxiv.org/abs/2611.05894v1) |
+| 2026-11-01 | [Seeing What Matters, Verifying What Pays: Load-Adaptive Speculative Decoding for Vision-Language Models](http://arxiv.org/abs/2611.01617v1) |
 | 2026-10-13 | [SP$^2$ec: Adaptive Self-Speculative Decoding for Vision-Language Models](http://arxiv.org/abs/2610.18735v3) |
 | 2026-09-30 | [HAWK: Rethinking Multimodal Drafting for Speculative Decoding](http://arxiv.org/abs/2610.00623v1) |
 | 2026-08-31 | [Vision Is Not Overhead: One-Pass Block Drafting for Lossless Speculative Decoding in Vision-Language Models](http://arxiv.org/abs/2609.00355v1) |
