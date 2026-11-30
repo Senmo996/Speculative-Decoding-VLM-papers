@@ -15,15 +15,10 @@ jobs:
 
     steps:
     - name: Checkout code
-      uses: actions/checkout@v3
-
-    - name: Set up Python
-      uses: actions/setup-python@v4
-      with:
-        python-version: '3.9'
+      uses: actions/checkout@v6
 
     - name: Run script
-      run: python main.py
+      run: python3 main.py
 
     - name: Commit and push changes
       run: |

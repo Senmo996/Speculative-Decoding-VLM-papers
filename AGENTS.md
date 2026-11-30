@@ -16,7 +16,7 @@ There are currently no dedicated `tests/`, package modules, or static assets. If
 - `python -m py_compile main.py` checks the script for syntax errors without running the arXiv request.
 - `git diff README.md` reviews generated table changes before committing.
 
-The script uses only Python standard library modules, so no dependency installation is required for normal use. GitHub Actions currently runs Python 3.9.
+The script uses only Python standard library modules, so no dependency installation is required for normal use. GitHub Actions runs the Ubuntu runner's preinstalled `python3`.
 
 ## Coding Style & Naming Conventions
 
