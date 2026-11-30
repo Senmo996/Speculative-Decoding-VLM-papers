@@ -14,6 +14,8 @@
 <!-- PAPERS_START -->
 | Date | Title |
 |:---:|:---|
+| 2026-11-16 | [VisHead-Spec: Head-Routed Visual Attention for Multimodal Speculative Decoding](http://arxiv.org/abs/2611.21839v1) |
+| 2026-11-13 | [MMFlash: Faster Speculative Decoding for Vision-Language Models](http://arxiv.org/abs/2611.18482v1) |
 | 2026-11-04 | [RECAP: Context-Aware Prediction Recycling with Request-Local and Persistent Memories for Multimodal Speculative Decoding](http://arxiv.org/abs/2611.05894v1) |
 | 2026-11-01 | [Seeing What Matters, Verifying What Pays: Load-Adaptive Speculative Decoding for Vision-Language Models](http://arxiv.org/abs/2611.01617v1) |
 | 2026-10-13 | [SP$^2$ec: Adaptive Self-Speculative Decoding for Vision-Language Models](http://arxiv.org/abs/2610.18735v3) |
