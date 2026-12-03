@@ -14,6 +14,8 @@
 <!-- PAPERS_START -->
 | Date | Title |
 |:---:|:---|
+| 2026-12-02 | [LinearSpec: Drafting from the Target's Memory for Long-Context Speculative Decoding in Hybrid Vision-Language Models](http://arxiv.org/abs/2612.02985v1) |
+| 2026-11-30 | [ReCue: Hidden-State Recycling for Vision-Language Speculative Decoding](http://arxiv.org/abs/2611.40301v1) |
 | 2026-11-16 | [VisHead-Spec: Head-Routed Visual Attention for Multimodal Speculative Decoding](http://arxiv.org/abs/2611.21839v1) |
 | 2026-11-13 | [MMFlash: Faster Speculative Decoding for Vision-Language Models](http://arxiv.org/abs/2611.18482v1) |
 | 2026-11-04 | [RECAP: Context-Aware Prediction Recycling with Request-Local and Persistent Memories for Multimodal Speculative Decoding](http://arxiv.org/abs/2611.05894v1) |
