@@ -14,6 +14,7 @@
 <!-- PAPERS_START -->
 | Date | Title |
 |:---:|:---|
+| 2026-12-09 | [VistaSpec: Preventing Speculative Decoding Degradation in Long-Horizon Multimodal Agents](http://arxiv.org/abs/2612.14598v1) |
 | 2026-12-02 | [LinearSpec: Drafting from the Target's Memory for Long-Context Speculative Decoding in Hybrid Vision-Language Models](http://arxiv.org/abs/2612.02985v1) |
 | 2026-11-30 | [ReCue: Hidden-State Recycling for Vision-Language Speculative Decoding](http://arxiv.org/abs/2611.40301v1) |
 | 2026-11-26 | [SpecGUI: Co-Designing Phase-Specialised Speculative Decoding and Visual Token Pruning for Efficient GUI Agents](https://arxiv.org/abs/2611.36290v1) |
