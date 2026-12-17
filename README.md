@@ -4,7 +4,7 @@
 ![Topic](https://img.shields.io/badge/Topic-Speculative_Decoding-blue?style=flat-square)
 ![Domain](https://img.shields.io/badge/Domain-Multimodal%20%2F%20VLM%20%2F%20Video--LLM-orange?style=flat-square)
 
-> 🤖 **About:** This repository automatically tracks the latest ArXiv papers on **Speculative Decoding** applied to **Multimodal/VLMs**, including **Video LLMs**, while excluding VLA (Action) papers.
+> 🤖 **About:** This repository automatically tracks the latest ArXiv papers on **Speculative Decoding** applied to **Multimodal/VLMs**, including **Video LLMs**, while excluding VLA (Action) papers. A manually curated **Speculative Video Generation** section (draft-verify for autoregressive/diffusion video generation, distinct from Video LLM understanding) is maintained below.
 > Updates every 2 days.
 
 ---
@@ -73,3 +73,20 @@
 | 2025-08-22 | [SpecVLM: Enhancing Speculative Decoding of Video LLMs via Verifier-Guided Token Pruning](http://arxiv.org/abs/2508.16201v2) |
 | 2025-05-25 | [Sparse-to-Dense: A Free Lunch for Lossless Acceleration of Video Understanding in LLMs](https://arxiv.org/abs/2505.19155v2) |
 <!-- VIDEO_PAPERS_END -->
+
+### 🎞️ Speculative Video Generation Papers
+
+> Manually curated representative works on speculative mechanisms for **video generation** (not Video LLM understanding): chunk-level draft–verify routing, token/timestep-level draft acceptance, and interactive speculative sampling. Generic diffusion acceleration (caching, distillation, quantization) without a speculative propose/accept mechanism is excluded.
+
+<!-- VIDEO_GEN_PAPERS_START -->
+| Date | Title |
+|:---:|:---|
+| 2026-11-25 | [ShowNow: Fine-Grained Speculative Streaming for Responsive World Models](https://arxiv.org/abs/2611.34693v1) |
+| 2026-11-23 | [Draft Forcing: Target-guided Speculative Drafting and Learned Verifier for Autoregressive Video Generation](https://arxiv.org/abs/2611.30328v2) |
+| 2026-10-15 | [Speculative Forcing for Efficient Autoregressive Video Generation](https://arxiv.org/abs/2610.22347v1) |
+| 2026-10-14 | [Speculative Sampling in Interactive Video Generation](https://arxiv.org/abs/2610.20556v1) |
+| 2026-04-19 | [Speculative Decoding for Autoregressive Video Generation](https://arxiv.org/abs/2604.17397v1) |
+| 2026-02-01 | [FlowCast: Trajectory Forecasting for Scalable Zero-Cost Speculative Flow Matching](https://arxiv.org/abs/2602.01329v1) |
+| 2025 | [ASDSV: Multimodal Generation Made Efficient with Approximate Speculative Diffusion and Speculative Verification](https://papers.neurips.cc/paper_files/paper/2025/hash/83c82e4af3146a12e456a68d9b3414b0-Abstract-Conference.html) (NeurIPS 2025) |
+| 2025-06-02 | [Playing with Transformer at 30+ FPS via Next-Frame Diffusion](https://arxiv.org/abs/2506.01380v1) |
+<!-- VIDEO_GEN_PAPERS_END -->
